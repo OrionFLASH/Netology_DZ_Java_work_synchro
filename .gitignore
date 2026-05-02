@@ -1,0 +1,7 @@
+log/
+.env
+__pycache__/
+*.tmp
+*.swp
+*.class
+target/

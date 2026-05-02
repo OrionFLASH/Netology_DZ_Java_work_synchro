@@ -1,0 +1,12 @@
+{
+  "task1": {
+    "letters": "RLRFR",
+    "routeLength": 100,
+    "routesCount": 1000
+  },
+  "task2": {
+    "letters": "RLRFR",
+    "routeLength": 100,
+    "routesCount": 1000
+  }
+}
